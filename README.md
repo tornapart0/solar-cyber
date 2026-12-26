@@ -1,6 +1,6 @@
 I wanted a small cyberdeck I could keep on a keychain and use while working on projects, in a workshop. Ibntroducing the new greates tempo lab assistant: Sprout, a solarpunk themed board with a weather screen, buttons, and a headphone connection. The assistant runs on my laptop because I wanted to keep the device small, eventually I want to move it onto a pi and have it be native.
 
-The PCB is a 60 by 50 mm carrier for a Seeed XIAO ESP32-S3, an Adafruit 4440 OLED, and an Adafruit 6309 headphone DAC breakout. It has leaves on the silkscreen and a sun around the keyring hole. The DAC connects with a wire harness and needs its own mount, so youy can put in headphones suring the event.
+The PCB is a 60 by 50 mm carrier for a Seeed XIAO ESP32-S3, an Adafruit 4440 OLED, and an Adafruit 6309 headphone DAC breakout. It has leaves on the silkscreen and a sun around the keyring hole. The DAC connects with a wire harness and needs its own mount, so you can put in headphones during the event. Working with PCB-way to create the PCB was a dream they have quick shipping and each PCB worked properly on first design. 
 
 ## Instructions
 Download solar-cyber.zip from this repo and unzip it. The complete project is inside, with the folders kept together. Open Sprout.kicad_pro in KiCad to work on the board(Let me kn ow if you have any advice as this was my first board). The fabrication folder has the Gerbers and drill files, and BOM.csv has the parts list. The software folder has the device code, laptop bridge, simulator, and setup instructions!
@@ -39,3 +39,8 @@ The board render is below. The editable board, schematic, and a copy of the firm
 
 
 ![SPROUT solarpunk PCB render](board-preview.png)
+
+
+## PCBWay sponsorship
+
+Thank you to [PCBWay](https://www.pcbway.com/) for sponsoring Sprout, my solar-cyber project, and helping bring this solarpunk workshop assistant to life! I appreciate your support for the project.
