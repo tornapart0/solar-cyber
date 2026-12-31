@@ -42,5 +42,63 @@ The board render is below. The editable board, schematic, and a copy of the firm
 
 
 ## PCBWay sponsorship
+PCBWay Sponsorship & Manufacturing Review
+
+A massive thank you to PCBWay for sponsoring the manufacturing of Sprout’s custom PCB and helping bring this project to life!
+
+My Experience with PCBWay
+
+Working with PCBWay throughout the development of Sprout was an absolutely wonderful experience. As this was my first custom PCB design, seeing my work transformed from a digital KiCad model into a professionally manufactured circuit board was an incredibly rewarding experience. PCBWay exceeded my expectations in manufacturing quality, shipping speed, and overall reliability.
+
+Exceptional Manufacturing Quality
+
+The quality of the PCBs I received from PCBWay was outstanding. Sprout was designed not only as a functional electronic device but also as an artistic interpretation of solarpunk technology. The board incorporates decorative leaves, a sun surrounding the keyring hole, and a compact layout intended to balance functionality with visual appeal.
+
+PCBWay brought this design to life beautifully. The professional finish and overall manufacturing quality made the boards feel like a finished product rather than an early experimental prototype. I was particularly impressed by how well the aesthetic elements of my design translated into a physical circuit board.
+
+It is incredibly satisfying to spend hours designing a PCB and receive a physical product that reflects the work and creativity invested into it.
+
+Incredibly Fast Shipping
+
+Another major highlight of my experience with PCBWay was their exceptionally fast shipping. One of the most frustrating aspects of hardware development can be waiting for manufactured components to arrive, especially when working under deadlines or trying to maintain momentum on a project.
+
+PCBWay made this process remarkably convenient. The boards arrived quickly, allowing me to continue developing Sprout without unnecessary delays. Their shipping speed made the transition from digital design to physical prototyping a genuinely enjoyable experience.
+
+Everything Worked on the First Try
+
+Perhaps the most impressive aspect of my experience was that the PCBs worked properly on the very first design.
+
+As someone manufacturing their first custom PCB, I was initially concerned about potential complications and the possibility of needing multiple revisions. However, the quality of the boards I received from PCBWay made the experience incredibly rewarding.
+
+Being able to move forward without immediately needing another fabrication run saved valuable development time and gave me significantly more confidence in pursuing future custom electronics projects.
+
+Supporting Students, Makers, and Innovation
+
+Beyond the manufacturing itself, I greatly appreciate PCBWay’s willingness to support independent makers and student-led engineering projects.
+
+Access to professional manufacturing services allows students and hobbyists to pursue projects that might otherwise be difficult to realize. PCBWay’s sponsorship helped bridge the gap between my original concept and a tangible electronic device.
+
+Sprout is a project that combines electronics, artificial intelligence, industrial design, and artistic expression. Having access to high-quality PCB manufacturing allowed me to bring these different disciplines together into a physical product.
+
+Final Recommendation
+
+I highly recommend PCBWay to anyone looking to manufacture custom printed circuit boards.
+
+My experience was overwhelmingly positive, from the exceptionally fast shipping to the outstanding manufacturing quality and successful first-design results.
+
+* Excellent PCB manufacturing quality
+* Exceptionally fast shipping
+* Professional appearance and finish
+* Successful first-design functionality
+* Wonderful overall manufacturing experience
+* Meaningful support for students and independent makers
+
+I would absolutely consider PCBWay for future electronics and engineering projects. Their manufacturing services made my first custom PCB experience both enjoyable and successful.
+
+Thank you again to the entire PCBWay team for supporting Sprout, encouraging independent innovation, and helping turn my ideas into reality!
+
+PCB Manufacturer and Project Sponsor: PCBWay — www.pcbway.com
+
+Disclosure: PCBWay sponsored the PCB fabrication for this project. This review reflects my personal experience with their manufacturing services.
 
 Thank you to [PCBWay](https://www.pcbway.com/) for sponsoring Sprout, my solar-cyber project, and helping bring this solarpunk workshop assistant to life! I appreciate your support for the project.
