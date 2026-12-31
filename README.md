@@ -37,6 +37,10 @@ The board render is below. The editable board, schematic, and a copy of the firm
 | Tax & shipping | — | — | — | $0.00 | — |
 | Total | — | — | — | $29.15 | — |
 
+**PCB Manufacturing Sponsor:** A special thank you to [PCBWay](https://www.pcbway.com/) for manufacturing and sponsoring the custom Sprout PCBs. Their exceptional manufacturing quality, fast shipping, and reliable fabrication made this project possible.
+
+*PCB prices listed above reflect the original planning estimate, not actual PCBWay charges.*
+
 
 ![SPROUT solarpunk PCB render](board-preview.png)
 
