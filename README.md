@@ -24,7 +24,7 @@ The board render is below. The editable board, schematic, and a copy of the firm
 | Seeed XIAO ESP32S3 standard with antenna | Existing carrier pinout; USB power | 1 | $7.49 | $7.49 | [Seeed Studio](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html) |
 | SparkFun Qwiic OLED 0.91 inch 128x32 LCD-24606 | SSD1306 128x32 at 0x3C; external 44.45x12.7mm display; adjust mounting | 1 | $9.95 | $9.95 | [SparkFun](https://www.sparkfun.com/sparkfun-qwiic-oled-display-0-91-in-128x32-lcd-24606.html) |
 | Adafruit TLV320DAC3100 headphone DAC breakout 6309 | Use existing J1 eight-wire harness; headphone jack included | 1 | $6.95 | $6.95 | [Adafruit #6309](https://www.adafruit.com/product/6309) |
-| SPROUT 60x50mm two-layer 1.6mm green FR4 HASL bare boards | Full five-board minimum-order cost; build one unit; no assembly or ENIG; delivery excluded | 5 | $0.40 | $2.00 | [JLCPCB fabrication quote](https://cart.jlcpcb.com/quote) |
+| SPROUT 60x50mm two-layer 1.6mm green FR4 HASL bare boards | Custom PCB manufactured and sponsored by PCBWay | 5 | $0.40* | $2.00* | [PCBWay](https://www.pcbway.com/) |
 | STEMMA QT / Qwiic 50mm four-pin cable | Connect J2 to external OLED | 1 | $0.95 | $0.95 | [Adafruit #4399](https://www.adafruit.com/product/4399) |
 | 6mm four-leg THT momentary switches | Match existing 6.5x4.5mm pin spacing before purchase | 3 | $0.20 | $0.60 | [LCSC C18078028](https://www.lcsc.com/product-detail/C18078028.html) |
 | 1x7 2.54mm female sockets | 15.24mm row spacing on carrier; use included XIAO male headers if supplied | 2 | $0.33 | $0.66 | [LCSC C22438157](https://www.lcsc.com/product-detail/C22438157.html) |
